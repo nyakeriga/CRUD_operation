@@ -1,0 +1,10 @@
+Timestamp: 2026-01-29_00-48-45
+Error Message: require_once(C:\Users\Admin\Downloads\飞鹰控打包\private\private/../vendor/autoload.php): Failed to open stream: No such file or directory
+Stack Trace:
+#0 C:\Users\Admin\Downloads\飞鹰控打包\private\private\Eaod41561.php(6): {closure:C:\Users\Admin\Downloads\飞鹰控打包\private\private\Eaod28491.php:131}(2, 'require_once(C:...', 'C:\\Users\\Admin\\...', 6)
+#1 C:\Users\Admin\Downloads\飞鹰控打包\private\private\Eaod41561.php(6): require_once()
+#2 C:\Users\Admin\Downloads\飞鹰控打包\private\private\Eaod14881.php(10): require_once('C:\\Users\\Admin\\...')
+#3 C:\Users\Admin\Downloads\飞鹰控打包\private\private\Eaod29251.php(2): require_once('C:\\Users\\Admin\\...')
+#4 C:\Users\Admin\Downloads\飞鹰控打包\private\private\decrypt_assets.php(3): require_once('C:\\Users\\Admin\\...')
+#5 {main}
+

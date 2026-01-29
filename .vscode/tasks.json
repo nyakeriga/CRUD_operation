@@ -1,0 +1,54 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build APK (EaodStarter.exe)",
+			"type": "shell",
+			"command": "EaodStarter.exe lunch",
+			"args": [],
+			"group": "build"
+		},
+		{
+			"label": "Build APK (EaodStarter.exe from private)",
+			"type": "shell",
+			"command": "private\\private\\EaodStarter.exe lunch",
+			"args": [],
+			"group": "build"
+		},
+		{
+			"label": "Build APK (EaodStarter.exe from private)",
+			"type": "shell",
+			"command": "private\\private\\EaodStarter.exe lunch",
+			"args": [],
+			"group": "build"
+		},
+		{
+			"label": "Build APK (EaodStarter.exe from private)",
+			"type": "shell",
+			"command": "private\\private\\EaodStarter.exe lunch",
+			"args": [],
+			"group": "build"
+		},
+		{
+			"label": "Build APK (EaodStarter.exe from private, direct)",
+			"type": "shell",
+			"command": "private\\private\\EaodStarter.exe lunch testid testuser testclient test@email.com MainActivity appfolder userhost 1 1 1 notifytitle notifymessage allprims blackprims debug appname 1.0 iconpath appurl logintitle logindis loginbtn lngshort 0 0 g null null null description 0",
+			"args": [],
+			"group": "build"
+		},
+		{
+			"label": "Build APK (EaodStarter.exe from private, direct)",
+			"type": "shell",
+			"command": "private\\private\\EaodStarter.exe lunch testid testuser testclient test@email.com MainActivity appfolder userhost 1 1 1 notifytitle notifymessage allprims blackprims debug appname 1.0 iconpath appurl logintitle logindis loginbtn lngshort 0 0 g null null null description 0",
+			"args": [],
+			"group": "build"
+		},
+		{
+			"label": "Build APK (EaodStarter.exe from private, direct)",
+			"type": "shell",
+			"command": "private\\private\\EaodStarter.exe lunch testid testuser testclient test@email.com MainActivity appfolder userhost 1 1 1 notifytitle notifymessage allprims blackprims debug appname 1.0 iconpath appurl logintitle logindis loginbtn lngshort 0 0 g null null null description 0",
+			"args": [],
+			"group": "build"
+		}
+	]
+}
